@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020202">
+  <title>WIX SOUND — студия звукозаписи в Москве</title>
+  <meta name="description" content="WIX SOUND — премиальная студия звукозаписи в Москве. Запись вокала, сведение, мастеринг, аренда зала, подкасты.">
+  <meta property="og:title" content="WIX SOUND — студия звукозаписи в Москве">
+  <meta property="og:description" content="Запись, сведение, мастеринг и аренда зала в атмосфере премиум-студии.">
+  <meta property="og:image" content="assets/img/studio-05.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+  <!-- Прелоадер -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__logo">WIX<span>SOUND</span></div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+
+  <!-- Эффекты поверх страницы -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== Шапка ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="WIX SOUND — на главную">
+        <span class="logo__mark"></span> WIX<span class="logo__accent">SOUND</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav__link is-active">Главная</a>
+        <a href="about.html" class="nav__link">Студия</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="gallery.html" class="nav__link">Интерьер</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <a href="contacts.html" class="btn btn--primary header__cta" data-cursor="hover">Забронировать</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Мобильное меню ===== -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="index.html" class="mobile-menu__link is-active">Главная</a>
+      <a href="about.html" class="mobile-menu__link">Студия</a>
+      <a href="services.html" class="mobile-menu__link">Услуги</a>
+      <a href="gallery.html" class="mobile-menu__link">Интерьер</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </nav>
+    <a href="contacts.html" class="btn btn--primary">Забронировать сессию</a>
+  </div>
+
+  <main>
+    <!-- ===== HERO — статичный экран: только фото певицы на плоском фоне #020202 ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <!-- Текст (левая часть) -->
+      <div class="container hero__content">
+        <div class="hero__text">
+          <p class="hero__eyebrow"><span class="pulse-dot"></span> WIX SOUND · Москва</p>
+          <h1 class="hero__title">
+            <span class="line">Создавай звук.</span>
+            <span class="line">Чувствуй <em>эмоцию.</em></span>
+          </h1>
+          <p class="hero__lead">Премиальная студия звукозаписи в Москве. Запиши свой звук там, где рождаются хиты.</p>
+          <div class="hero__actions">
+            <a href="contacts.html" class="btn btn--primary" data-cursor="hover">Забронировать сессию</a>
+            <a href="gallery.html" class="btn btn--ghost" data-cursor="hover"><span class="btn__play"></span> Смотреть студию</a>
+          </div>
+          <div class="hero__mini">
+            <div><strong>6 лет</strong><span>на сцене Москвы</span></div>
+            <div><strong>1200+</strong><span>записанных треков</span></div>
+            <div><strong>24/7</strong><span>по записи</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Изображение певицы (правая часть), сливается с фоном -->
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__visual-inner">
+          <img class="hero__static" src="assets/img/singer-hero.webp"
+               alt="Девушка в наушниках поёт у студийного микрофона">
+          <span class="hero__visual-fade"></span>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true"><span>Листай</span><span class="hero__scroll-line"></span></div>
+    </section>
+
+    <!-- ===== Бегущая строка ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>RØDE</span><span class="dot">●</span><span>SENNHEISER</span><span class="dot">●</span>
+        <span>NEUMANN</span><span class="dot">●</span><span>UNIVERSAL AUDIO</span><span class="dot">●</span>
+        <span>ABLETON</span><span class="dot">●</span><span>YAMAHA</span><span class="dot">●</span>
+        <span>RØDE</span><span class="dot">●</span><span>SENNHEISER</span><span class="dot">●</span>
+        <span>NEUMANN</span><span class="dot">●</span><span>UNIVERSAL AUDIO</span><span class="dot">●</span>
+        <span>ABLETON</span><span class="dot">●</span><span>YAMAHA</span><span class="dot">●</span>
+      </div>
+    </div>
+
+    <!-- ===== Зачем выбирать студию (с параллакс-кластером фото) ===== -->
+    <section class="why section">
+      <div class="container why__grid">
+        <!-- Кластер из двух фото с эффектом глубины (data-depth обрабатывается в JS) -->
+        <div class="why__cluster" data-reveal>
+          <figure class="why__photo why__photo--main" data-depth="0.5">
+            <img src="assets/img/studio-05.jpg" alt="Лаундж-зона студии WIX SOUND с камином и подсветкой">
+            <figcaption class="why__photo-tag"><span>Лаундж-зона</span><span>WIX SOUND</span></figcaption>
+          </figure>
+          <figure class="why__photo why__photo--sub" data-depth="1.1">
+            <img src="assets/img/studio-09.jpg" alt="Микрофон RØDE и наушники Sennheiser в кабине записи">
+          </figure>
+        </div>
+        <div class="why__text">
+          <span class="section__tag" data-reveal>Зачем выбирать студию</span>
+          <h2 class="section__title" data-reveal>Дом запишет голос.<br>Студия запишет <em>звук</em></h2>
+          <p class="section__desc" data-reveal>
+            Разница слышна с первой секунды: ровная акустика без эха, чистый
+            тракт без шума и инженер, который вытянет из голоса максимум.
+          </p>
+          <ul class="why__list">
+            <li data-reveal><span class="why__num">01</span><div><h3>Акустика, а не комната</h3><p>Звукоизоляция и панели убирают эхо и лишние частоты.</p></div></li>
+            <li data-reveal><span class="why__num">02</span><div><h3>Профессиональный тракт</h3><p>Микрофон, интерфейс и мониторинг студийного класса.</p></div></li>
+            <li data-reveal><span class="why__num">03</span><div><h3>Инженер рядом</h3><p>Помогаем поймать подачу и собрать дубли в готовый трек.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Микрофон со scroll-анимацией ===== -->
+    <section class="mic section" id="micShow">
+      <div class="container mic__inner">
+        <div class="mic__text">
+          <span class="section__tag" data-reveal>Сердце студии</span>
+          <h2 class="section__title" data-reveal>Микрофон, который<br>слышит <em>каждый нюанс</em></h2>
+          <p class="section__desc" data-reveal>
+            Студийный RØDE с поп-фильтром и амортизирующим креплением — чистый,
+            тёплый и детальный звук без лишних призвуков. Именно с него начинается
+            твой трек.
+          </p>
+          <ul class="why__list" style="margin-top:28px;">
+            <li data-reveal><span class="why__num">—</span><div><h3>Конденсаторный капсюль</h3><p>Ловит дыхание фразы и тончайшие оттенки подачи.</p></div></li>
+            <li data-reveal><span class="why__num">—</span><div><h3>Поп-фильтр и shock-mount</h3><p>Без щелчков, взрывных согласных и вибраций.</p></div></li>
+          </ul>
+        </div>
+        <div class="mic__visual" data-reveal>
+          <span class="mic__glow" aria-hidden="true"></span>
+          <span class="mic__ring" aria-hidden="true"></span>
+          <span class="mic__ring mic__ring--2" aria-hidden="true"></span>
+          <img class="mic__img" src="assets/img/mic-scroll.webp" alt="Студийный микрофон RØDE с поп-фильтром">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Услуги (превью) ===== -->
+    <section class="services section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__tag" data-reveal>Услуги</span>
+            <h2 class="section__title" data-reveal>Полный цикл<br>от идеи до мастера</h2>
+          </div>
+          <p class="section__desc" data-reveal>Берём проект на любом этапе — от первой строчки до трека, который можно заливать на площадки.</p>
+        </div>
+
+        <!-- Карточки с переворотом при наведении: подробное описание на обороте -->
+        <div class="bento">
+          <article class="bento__card bento__card--lg flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V5a3 3 0 0 1 3-3z"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><path d="M12 18v4M8 22h8"/></svg></div>
+                <h3>Запись вокала</h3>
+                <p>Конденсаторный микрофон, чистый тракт и инженер, который поймает нужный дубль. Любой жанр.</p>
+                <span class="bento__price">от 1 500 ₽/час</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Что входит в запись</h4>
+                <ul>
+                  <li>Подбор микрофона и обработки под твой голос</li>
+                  <li>Запись дублей без спешки, с правками на ходу</li>
+                  <li>Чистка от шумов и щелчков сразу на сессии</li>
+                  <li>Исходники WAV отдаём в тот же день</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="bento__card flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/></svg></div>
+                <h3>Сведение</h3>
+                <p>Баланс, эффекты и глубина — каждый элемент на своём месте.</p>
+                <span class="bento__price">от 3 000 ₽</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Как сводим</h4>
+                <p>Эквализация, компрессия, пространство и эффекты. Вокал садится в бит, трек дышит и звучит объёмно на любых колонках.</p>
+              </div>
+            </div>
+          </article>
+          <article class="bento__card flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h3l2-7 4 14 2-7h7"/></svg></div>
+                <h3>Мастеринг</h3>
+                <p>Финальная громкость и плотность под стриминг.</p>
+                <span class="bento__price">от 2 000 ₽</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Финальный штрих</h4>
+                <p>Доводим громкость до стандартов площадок, добавляем плотность и блеск. Трек звучит ровно и громко — как у топов.</p>
+              </div>
+            </div>
+          </article>
+          <article class="bento__card bento__card--wide flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+                <h3>Аренда зала и подкасты</h3>
+                <p>Снимай студию под свой проект — съёмки, эфиры, многоканальная запись подкастов.</p>
+                <span class="bento__price">от 1 200 ₽/час</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Под любой формат</h4>
+                <p>Многоканальная запись на несколько микрофонов, свет для съёмки, лаундж и кухня. Готовое аудио и видео — для соцсетей и площадок.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align:center; margin-top:48px;" data-reveal>
+          <a href="services.html" class="btn btn--ghost" data-cursor="hover">Все услуги и тарифы →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Статистика ===== -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="stats stats--bordered">
+          <div class="stat" data-reveal><span class="stat__num" data-count="1200">0</span><span class="stat__plus">+</span><p>записанных треков</p></div>
+          <div class="stat" data-reveal><span class="stat__num" data-count="350">0</span><span class="stat__plus">+</span><p>довольных артистов</p></div>
+          <div class="stat" data-reveal><span class="stat__num" data-count="24">0</span><span class="stat__plus">/7</span><p>бронирование сессий</p></div>
+          <div class="stat" data-reveal><span class="stat__num" data-count="6">0</span><p>лет на сцене</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Галерея (превью-карусель) ===== -->
+    <section class="gallery section" style="padding-top:0;">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__tag" data-reveal>Интерьер</span>
+            <h2 class="section__title" data-reveal>Атмосфера, в которой<br>хочется творить</h2>
+          </div>
+          <p class="section__desc" data-reveal>Лента листается сама — можно прокрутить вручную или перетащить.</p>
+        </div>
+      </div>
+      <div class="gallery__viewport" id="galleryViewport">
+        <div class="gallery__track" id="galleryTrack">
+          <figure class="gallery__item"><img src="assets/img/studio-05.jpg" alt="Лаундж-зона с камином" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-07.jpg" alt="Диван и неоновая вывеска" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-09.jpg" alt="Микрофон RØDE и наушники Sennheiser" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-03.jpg" alt="Микрофон Neumann в подсветке" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-13.jpg" alt="Рабочее место звукорежиссёра" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-02.jpg" alt="Зона с камином и LED-подсветкой" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-11.jpg" alt="Аудиоинтерфейс Universal Audio" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-06.jpg" alt="Просторный зал студии" loading="lazy" draggable="false"></figure>
+        </div>
+      </div>
+      <div class="container" style="text-align:center; margin-top:40px;" data-reveal>
+        <a href="gallery.html" class="btn btn--ghost" data-cursor="hover">Вся галерея →</a>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-band section">
+      <div class="container">
+        <div class="cta-band__inner" data-reveal>
+          <h2>Готов записать <em>свой трек?</em></h2>
+          <p>Оставь заявку — ответим в течение 15 минут и подберём удобное время.</p>
+          <a href="contacts.html" class="btn btn--primary" data-cursor="hover">Забронировать сессию</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Футер ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--lg">WIX<span class="logo__accent">SOUND</span></a>
+        <p>Студия звукозаписи в Москве. Запись · Сведение · Мастеринг.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Навигация</h4>
+        <a href="about.html" data-cursor="hover">О студии</a>
+        <a href="services.html" data-cursor="hover">Услуги</a>
+        <a href="gallery.html" data-cursor="hover">Интерьер</a>
+        <a href="contacts.html" data-cursor="hover">Контакты</a>
+      </div>
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <a href="tel:+74951234567" data-cursor="hover">+7 (495) 123-45-67</a>
+        <a href="https://t.me/wixsound" target="_blank" rel="noopener" data-cursor="hover">Telegram · @wixsound</a>
+        <span>Москва, центр</span>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 WIX SOUND. Все права защищены.</span>
+      <a href="#hero" class="footer__top" data-cursor="hover">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>

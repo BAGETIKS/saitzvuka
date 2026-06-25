@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020202">
+  <title>Контакты и бронирование — WIX SOUND</title>
+  <meta name="description" content="Контакты студии звукозаписи WIX SOUND в Москве. Забронируй сессию: запись, сведение, мастеринг, аренда.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__logo">WIX<span>SOUND</span></div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="WIX SOUND — на главную"><span class="logo__mark"></span> WIX<span class="logo__accent">SOUND</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="about.html" class="nav__link">Студия</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="gallery.html" class="nav__link">Интерьер</a>
+        <a href="contacts.html" class="nav__link is-active">Контакты</a>
+      </nav>
+      <a href="contacts.html" class="btn btn--primary header__cta" data-cursor="hover">Забронировать</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="about.html" class="mobile-menu__link">Студия</a>
+      <a href="services.html" class="mobile-menu__link">Услуги</a>
+      <a href="gallery.html" class="mobile-menu__link">Интерьер</a>
+      <a href="contacts.html" class="mobile-menu__link is-active">Контакты</a>
+    </nav>
+    <a href="contacts.html" class="btn btn--primary">Забронировать сессию</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg" aria-hidden="true"><img src="assets/img/studio-02.jpg" alt=""></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / <span>Контакты</span></nav>
+        <h1 class="page-hero__title">Забронируй<br>свою <em>сессию</em></h1>
+        <p class="page-hero__lead">Оставь заявку — ответим в течение 15 минут и подберём удобное время. Или напиши нам напрямую.</p>
+      </div>
+    </section>
+
+    <section class="contacts section" id="contacts" style="padding-top: clamp(40px,6vw,80px);">
+      <div class="container contacts__grid">
+        <div class="contacts__info">
+          <span class="section__tag" data-reveal>Контакты</span>
+          <h2 class="section__title" data-reveal>На связи<br>каждый день</h2>
+          <ul class="contacts__list">
+            <li data-reveal><span class="contacts__label">Телефон</span><a href="tel:+74951234567" data-cursor="hover">+7 (495) 123-45-67</a></li>
+            <li data-reveal><span class="contacts__label">Telegram</span><a href="https://t.me/wixsound" target="_blank" rel="noopener" data-cursor="hover">@wixsound</a></li>
+            <li data-reveal><span class="contacts__label">Email</span><a href="mailto:hello@wixsound.ru" data-cursor="hover">hello@wixsound.ru</a></li>
+            <li data-reveal><span class="contacts__label">Адрес</span><span>Москва, центр · точный адрес после брони</span></li>
+            <li data-reveal><span class="contacts__label">Время работы</span><span>Ежедневно · 24/7 по записи</span></li>
+          </ul>
+        </div>
+
+        <!-- Форма брони (валидация в main.js) -->
+        <form class="booking" id="bookingForm" novalidate data-reveal>
+          <div class="field">
+            <label for="name">Как тебя зовут</label>
+            <input type="text" id="name" name="name" placeholder="Имя или ник" required>
+            <span class="field__error" data-error-for="name"></span>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+            <span class="field__error" data-error-for="phone"></span>
+          </div>
+          <div class="field">
+            <label for="service">Что нужно</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Выбери услугу</option>
+              <option>Запись вокала</option>
+              <option>Сведение</option>
+              <option>Мастеринг</option>
+              <option>Подкаст / видео</option>
+              <option>Аренда зала</option>
+            </select>
+            <span class="field__error" data-error-for="service"></span>
+          </div>
+          <div class="field">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" name="comment" rows="3" placeholder="Расскажи о проекте (необязательно)"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block" data-cursor="hover">Отправить заявку</button>
+          <p class="booking__note">Нажимая кнопку, ты соглашаешься на обработку данных.</p>
+          <div class="booking__success" id="bookingSuccess" hidden>Спасибо! Заявка принята — свяжемся с тобой в ближайшее время.</div>
+        </form>
+      </div>
+
+      <!-- Карта (заглушка — заменить на Яндекс.Карты/iframe) -->
+      <div class="container">
+        <div class="map" data-reveal>
+          <div class="map__placeholder">
+            <strong>WIX SOUND · Москва</strong>
+            <span>Здесь будет интерактивная карта. Точный адрес сообщаем после бронирования.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand"><a href="index.html" class="logo logo--lg">WIX<span class="logo__accent">SOUND</span></a><p>Студия звукозаписи в Москве. Запись · Сведение · Мастеринг.</p></div>
+      <div class="footer__col"><h4>Навигация</h4><a href="about.html" data-cursor="hover">О студии</a><a href="services.html" data-cursor="hover">Услуги</a><a href="gallery.html" data-cursor="hover">Интерьер</a><a href="contacts.html" data-cursor="hover">Контакты</a></div>
+      <div class="footer__col"><h4>Контакты</h4><a href="tel:+74951234567" data-cursor="hover">+7 (495) 123-45-67</a><a href="https://t.me/wixsound" target="_blank" rel="noopener" data-cursor="hover">Telegram · @wixsound</a><span>Москва, центр</span></div>
+    </div>
+    <div class="container footer__bottom"><span>© 2026 WIX SOUND. Все права защищены.</span><a href="#" class="footer__top" data-cursor="hover">Наверх ↑</a></div>
+  </footer>
+
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>

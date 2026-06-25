@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020202">
+  <title>Интерьер студии — WIX SOUND</title>
+  <meta name="description" content="Интерьер студии звукозаписи WIX SOUND в Москве: лаундж, кабина записи, оборудование, подсветка.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__logo">WIX<span>SOUND</span></div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="WIX SOUND — на главную"><span class="logo__mark"></span> WIX<span class="logo__accent">SOUND</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="about.html" class="nav__link">Студия</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="gallery.html" class="nav__link is-active">Интерьер</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <a href="contacts.html" class="btn btn--primary header__cta" data-cursor="hover">Забронировать</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="about.html" class="mobile-menu__link">Студия</a>
+      <a href="services.html" class="mobile-menu__link">Услуги</a>
+      <a href="gallery.html" class="mobile-menu__link is-active">Интерьер</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </nav>
+    <a href="contacts.html" class="btn btn--primary">Забронировать сессию</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg" aria-hidden="true"><img src="assets/img/studio-05.jpg" alt=""></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / <span>Интерьер</span></nav>
+        <h1 class="page-hero__title">Атмосфера, в которой<br>хочется <em>творить</em></h1>
+        <p class="page-hero__lead">Тёплый свет, мягкая мебель и техника под рукой. Загляни внутрь ещё до того, как приедешь на сессию.</p>
+      </div>
+    </section>
+
+    <!-- Авто-карусель -->
+    <section style="padding-block: clamp(24px,4vw,48px);">
+      <div class="gallery__viewport" id="galleryViewport">
+        <div class="gallery__track" id="galleryTrack">
+          <figure class="gallery__item"><img src="assets/img/studio-05.jpg" alt="Лаундж-зона с камином" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-07.jpg" alt="Диван и неоновая вывеска" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-09.jpg" alt="Микрофон RØDE и наушники Sennheiser" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-03.jpg" alt="Микрофон Neumann в подсветке" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-13.jpg" alt="Рабочее место звукорежиссёра" loading="lazy" draggable="false"></figure>
+          <figure class="gallery__item"><img src="assets/img/studio-02.jpg" alt="Зона с камином и LED-подсветкой" loading="lazy" draggable="false"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Полная сетка всех фото -->
+    <section class="section" style="padding-top: clamp(24px,4vw,48px);">
+      <div class="container">
+        <div class="section__head">
+          <div><span class="section__tag" data-reveal>Все фото</span><h2 class="section__title" data-reveal>Каждый угол<br>студии</h2></div>
+          <p class="section__desc" data-reveal>16 кадров реального интерьера WIX SOUND — без стоков и рендеров.</p>
+        </div>
+
+        <div class="grid-gallery">
+          <figure data-reveal><img src="assets/img/studio-05.jpg" alt="Лаундж-зона с камином" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-09.jpg" alt="Микрофон RØDE и наушники Sennheiser" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-01.jpg" alt="Неоновая вывеска WIX SOUND над диваном" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-03.jpg" alt="Микрофон Neumann в розовой подсветке" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-07.jpg" alt="Лаундж с диваном и вывеской" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-02.jpg" alt="Камин и LED-подсветка" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-11.jpg" alt="Аудиоинтерфейс Universal Audio Volt" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-13.jpg" alt="Рабочее место с креслом и монитором" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-06.jpg" alt="Просторный зал студии" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-08.jpg" alt="Камин и акустические панели" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-10.jpg" alt="Наушники Sennheiser крупным планом" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-04.jpg" alt="ТВ с камином и подсветкой стен" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-12.jpg" alt="Акустические панели и подсветка" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-15.jpg" alt="Гардеробная зона с неоном" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-14.jpg" alt="Чайная зона для гостей" loading="lazy"></figure>
+          <figure data-reveal><img src="assets/img/studio-16.jpg" alt="Кухонная зона и напитки" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band section" style="padding-top:0;">
+      <div class="container"><div class="cta-band__inner" data-reveal>
+        <h2>Понравилась <em>атмосфера?</em></h2>
+        <p>Забронируй сессию — и запиши свой трек именно здесь.</p>
+        <a href="contacts.html" class="btn btn--primary" data-cursor="hover">Забронировать сессию</a>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand"><a href="index.html" class="logo logo--lg">WIX<span class="logo__accent">SOUND</span></a><p>Студия звукозаписи в Москве. Запись · Сведение · Мастеринг.</p></div>
+      <div class="footer__col"><h4>Навигация</h4><a href="about.html" data-cursor="hover">О студии</a><a href="services.html" data-cursor="hover">Услуги</a><a href="gallery.html" data-cursor="hover">Интерьер</a><a href="contacts.html" data-cursor="hover">Контакты</a></div>
+      <div class="footer__col"><h4>Контакты</h4><a href="tel:+74951234567" data-cursor="hover">+7 (495) 123-45-67</a><a href="https://t.me/wixsound" target="_blank" rel="noopener" data-cursor="hover">Telegram · @wixsound</a><span>Москва, центр</span></div>
+    </div>
+    <div class="container footer__bottom"><span>© 2026 WIX SOUND. Все права защищены.</span><a href="#" class="footer__top" data-cursor="hover">Наверх ↑</a></div>
+  </footer>
+
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>

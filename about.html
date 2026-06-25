@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020202">
+  <title>О студии — WIX SOUND</title>
+  <meta name="description" content="WIX SOUND — о студии звукозаписи в Москве: акустика, оборудование RØDE и Sennheiser, как проходит сессия.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__logo">WIX<span>SOUND</span></div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="WIX SOUND — на главную"><span class="logo__mark"></span> WIX<span class="logo__accent">SOUND</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="about.html" class="nav__link is-active">Студия</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="gallery.html" class="nav__link">Интерьер</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <a href="contacts.html" class="btn btn--primary header__cta" data-cursor="hover">Забронировать</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="about.html" class="mobile-menu__link is-active">Студия</a>
+      <a href="services.html" class="mobile-menu__link">Услуги</a>
+      <a href="gallery.html" class="mobile-menu__link">Интерьер</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </nav>
+    <a href="contacts.html" class="btn btn--primary">Забронировать сессию</a>
+  </div>
+
+  <!-- Неоновая «рельса»: рисуется голубым неоном по мере прокрутки страницы
+       и сопровождает клиента (управляется в main.js по прогрессу скролла) -->
+  <div class="neon-rail" aria-hidden="true">
+    <svg viewBox="0 0 120 1000" preserveAspectRatio="none">
+      <path class="neon-rail__base" d="M70,-20 C 30,140 20,210 48,330 C 76,450 104,520 60,650 C 26,752 84,840 50,940 L 58,1030" />
+      <path id="neonPath" d="M70,-20 C 30,140 20,210 48,330 C 76,450 104,520 60,650 C 26,752 84,840 50,940 L 58,1030" />
+    </svg>
+  </div>
+
+  <main>
+    <!-- Hero страницы -->
+    <section class="page-hero">
+      <div class="page-hero__bg" aria-hidden="true"><img src="assets/img/studio-07.jpg" alt=""></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / <span>Студия</span></nav>
+        <h1 class="page-hero__title">Место, где идею<br>доводят до <em>релиза</em></h1>
+        <p class="page-hero__lead">WIX SOUND — продуманное пространство с правильной акустикой, тёплым светом и техникой студийного класса.</p>
+      </div>
+    </section>
+
+    <!-- О студии -->
+    <section class="about section" style="padding-top: clamp(40px,6vw,80px);">
+      <div class="container why__grid">
+        <div class="why__text">
+          <span class="section__tag" data-reveal>О нас</span>
+          <h2 class="section__title" data-reveal>Не просто комната<br>с микрофоном</h2>
+          <p class="section__desc" data-reveal>
+            Мы собрали студию, в которой комфортно работать часами: звукоизоляция в каждой зоне,
+            лаундж для отдыха между дублями и инженер, который помогает поймать вайб.
+            С нами работают и новички, и артисты со своим звуком.
+          </p>
+          <ul class="why__list">
+            <li data-reveal><span class="why__num">01</span><div><h3>Звукоизоляция и акустика</h3><p>Панели и обработка по периметру каждой зоны.</p></div></li>
+            <li data-reveal><span class="why__num">02</span><div><h3>Лаундж и кухня</h3><p>Диван, камин, напитки — отдыхай между записями.</p></div></li>
+            <li data-reveal><span class="why__num">03</span><div><h3>Инженер на сессии</h3><p>Всегда рядом: подскажет подачу и соберёт дубли.</p></div></li>
+          </ul>
+        </div>
+        <figure class="why__media" data-reveal>
+          <img src="assets/img/studio-01.jpg" alt="Неоновая вывеска WIX SOUND в лаундж-зоне студии">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Оборудование -->
+    <section class="gear section" id="gear">
+      <div class="container gear__grid">
+        <div class="gear__media" data-reveal>
+          <img src="assets/img/studio-09.jpg" alt="Микрофон RØDE на стойке и наушники Sennheiser HD 206">
+        </div>
+        <div class="gear__text">
+          <span class="section__tag" data-reveal>Оборудование</span>
+          <h2 class="section__title" data-reveal>Техника, которой<br>доверяют профи</h2>
+          <p class="section__desc" data-reveal>Тракт, на котором работают на больших студиях — чтобы ограничением был только талант, а не железо.</p>
+          <ul class="gear__list">
+            <li data-reveal><span class="gear__name">Микрофон RØDE</span><span class="gear__meta">Конденсаторный, тёплый детальный вокал</span></li>
+            <li data-reveal><span class="gear__name">Sennheiser HD 206</span><span class="gear__meta">Мониторные наушники для точного контроля</span></li>
+            <li data-reveal><span class="gear__name">Universal Audio Volt</span><span class="gear__meta">Чистое преобразование без шума</span></li>
+            <li data-reveal><span class="gear__name">Микрофон Neumann</span><span class="gear__meta">Эталонная детализация для вокала</span></li>
+            <li data-reveal><span class="gear__name">Акустическая обработка</span><span class="gear__meta">Панели и звукоизоляция по периметру</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Процесс -->
+    <section class="process section" style="padding-top:0;">
+      <div class="container">
+        <div class="section__head">
+          <div><span class="section__tag" data-reveal>Процесс</span><h2 class="section__title" data-reveal>Как проходит<br>сессия</h2></div>
+        </div>
+        <ol class="steps">
+          <li class="step" data-reveal><span class="step__num">01</span><h3>Заявка</h3><p>Пишешь нам — подбираем дату, время и формат под задачу.</p></li>
+          <li class="step" data-reveal><span class="step__num">02</span><h3>Подготовка</h3><p>Настраиваем тракт под твой голос и референс заранее.</p></li>
+          <li class="step" data-reveal><span class="step__num">03</span><h3>Запись</h3><p>Работаем спокойно, ловим лучшие дубли. Инженер рядом.</p></li>
+          <li class="step" data-reveal><span class="step__num">04</span><h3>Релиз</h3><p>Сводим, мастерим и отдаём готовый трек на площадки.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews section" style="padding-top:0;">
+      <div class="container">
+        <div class="section__head"><div><span class="section__tag" data-reveal>Отзывы</span><h2 class="section__title" data-reveal>Что говорят<br>артисты</h2></div></div>
+        <div class="reviews__grid">
+          <blockquote class="review" data-reveal data-cursor="hover"><p>«Записал тут весь EP. Звук жирный, атмосфера ламповая — не хотелось уезжать.»</p><footer><strong>Артур К.</strong><span>рэп-исполнитель</span></footer></blockquote>
+          <blockquote class="review" data-reveal data-cursor="hover"><p>«Снимали подкаст — всё по уровню: свет, звук, кофе. Материал отдали монтажёру, он был в шоке.»</p><footer><strong>Лена М.</strong><span>ведущая подкаста</span></footer></blockquote>
+          <blockquote class="review" data-reveal data-cursor="hover"><p>«Сведение и мастеринг сделали так, что трек зазвучал как у топов. Беру их на постоянку.»</p><footer><strong>DVKE</strong><span>продюсер</span></footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band section" style="padding-top:0;">
+      <div class="container"><div class="cta-band__inner" data-reveal>
+        <h2>Хочешь записаться<em> у нас?</em></h2>
+        <p>Подберём дату и формат под твой проект. Ответ — в течение 15 минут.</p>
+        <a href="contacts.html" class="btn btn--primary" data-cursor="hover">Забронировать сессию</a>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand"><a href="index.html" class="logo logo--lg">WIX<span class="logo__accent">SOUND</span></a><p>Студия звукозаписи в Москве. Запись · Сведение · Мастеринг.</p></div>
+      <div class="footer__col"><h4>Навигация</h4><a href="about.html" data-cursor="hover">О студии</a><a href="services.html" data-cursor="hover">Услуги</a><a href="gallery.html" data-cursor="hover">Интерьер</a><a href="contacts.html" data-cursor="hover">Контакты</a></div>
+      <div class="footer__col"><h4>Контакты</h4><a href="tel:+74951234567" data-cursor="hover">+7 (495) 123-45-67</a><a href="https://t.me/wixsound" target="_blank" rel="noopener" data-cursor="hover">Telegram · @wixsound</a><span>Москва, центр</span></div>
+    </div>
+    <div class="container footer__bottom"><span>© 2026 WIX SOUND. Все права защищены.</span><a href="#" class="footer__top" data-cursor="hover">Наверх ↑</a></div>
+  </footer>
+
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>

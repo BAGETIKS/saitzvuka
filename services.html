@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020202">
+  <title>Услуги и тарифы — WIX SOUND</title>
+  <meta name="description" content="Услуги студии WIX SOUND в Москве: запись вокала, сведение, мастеринг, подкасты, аренда зала. Прозрачные тарифы.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__logo">WIX<span>SOUND</span></div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="WIX SOUND — на главную"><span class="logo__mark"></span> WIX<span class="logo__accent">SOUND</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="about.html" class="nav__link">Студия</a>
+        <a href="services.html" class="nav__link is-active">Услуги</a>
+        <a href="gallery.html" class="nav__link">Интерьер</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <a href="contacts.html" class="btn btn--primary header__cta" data-cursor="hover">Забронировать</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="about.html" class="mobile-menu__link">Студия</a>
+      <a href="services.html" class="mobile-menu__link is-active">Услуги</a>
+      <a href="gallery.html" class="mobile-menu__link">Интерьер</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </nav>
+    <a href="contacts.html" class="btn btn--primary">Забронировать сессию</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg" aria-hidden="true"><img src="assets/img/studio-03.jpg" alt=""></div>
+      <!-- Пузырьки bubblegum: плавно «надуваются» и парят (палитра бренда) -->
+      <div class="bubbles" aria-hidden="true">
+        <span class="bubble" style="width:140px;height:140px;left:6%;top:18%;--bd:17s;--bp:5s;--delay:0s;"></span>
+        <span class="bubble bubble--atoll" style="width:90px;height:90px;left:22%;top:54%;--bd:14s;--bp:6s;--delay:1.2s;"></span>
+        <span class="bubble" style="width:64px;height:64px;left:42%;top:24%;--bd:12s;--bp:4.4s;--delay:0.6s;"></span>
+        <span class="bubble" style="width:180px;height:180px;right:8%;top:30%;--bd:19s;--bp:6.5s;--delay:0.3s;"></span>
+        <span class="bubble bubble--atoll" style="width:110px;height:110px;right:24%;top:62%;--bd:15s;--bp:5.5s;--delay:1.8s;"></span>
+        <span class="bubble" style="width:50px;height:50px;left:64%;top:14%;--bd:11s;--bp:3.8s;--delay:0.9s;"></span>
+      </div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / <span>Услуги</span></nav>
+        <h1 class="page-hero__title">Услуги <em>и тарифы</em></h1>
+        <p class="page-hero__lead">Берём проект на любом этапе — от первой строчки до готового мастера. Ниже — что мы делаем и сколько это стоит.</p>
+      </div>
+    </section>
+
+    <!-- Услуги — РОВНАЯ сетка (без «лесенки») + переворот при наведении -->
+    <section class="services section" style="padding-top: clamp(40px,6vw,80px);">
+      <div class="container">
+        <div class="services-grid">
+          <article class="service-card flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V5a3 3 0 0 1 3-3z"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><path d="M12 18v4M8 22h8"/></svg></div>
+                <h3>Запись вокала</h3>
+                <p>Конденсаторный микрофон, чистый тракт и инженер, который поймает нужный дубль.</p>
+                <span class="bento__price">от 1 500 ₽/час</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Что входит</h4>
+                <ul><li>Подбор микрофона под голос</li><li>Дубли без спешки и правки на ходу</li><li>Чистка шумов на сессии</li><li>Исходники WAV в тот же день</li></ul>
+              </div>
+            </div>
+          </article>
+          <article class="service-card flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/></svg></div>
+                <h3>Сведение</h3>
+                <p>Баланс, эффекты и глубина — каждый элемент на своём месте.</p>
+                <span class="bento__price">от 3 000 ₽</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Как сводим</h4>
+                <p>Эквализация, компрессия, пространство и эффекты. Вокал садится в бит, трек дышит и звучит объёмно на любых колонках.</p>
+              </div>
+            </div>
+          </article>
+          <article class="service-card flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h3l2-7 4 14 2-7h7"/></svg></div>
+                <h3>Мастеринг</h3>
+                <p>Финальная громкость и плотность под стриминг.</p>
+                <span class="bento__price">от 2 000 ₽</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Финальный штрих</h4>
+                <p>Доводим громкость до стандартов площадок, добавляем плотность и блеск. Трек звучит ровно и громко — как у топов.</p>
+              </div>
+            </div>
+          </article>
+          <article class="service-card flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M17 9l4-2v10l-4-2"/></svg></div>
+                <h3>Подкасты и видео</h3>
+                <p>Многоканальная запись и съёмка контента под соцсети.</p>
+                <span class="bento__price">от 2 500 ₽/час</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Контент под ключ</h4>
+                <p>Несколько микрофонов, свет для съёмки и монтаж-исходники. Готовое аудио и видео для соцсетей и площадок.</p>
+              </div>
+            </div>
+          </article>
+          <article class="service-card flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+                <h3>Аренда зала</h3>
+                <p>Студия под свой проект — съёмки, репетиции, прямые эфиры.</p>
+                <span class="bento__price">от 1 200 ₽/час</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Что включено</h4>
+                <ul><li>Зал целиком на твоё время</li><li>Свет и техника</li><li>Лаундж и кухня</li><li>Гибкое расписание</li></ul>
+              </div>
+            </div>
+          </article>
+          <article class="service-card flip" data-reveal data-cursor="hover">
+            <div class="flip__inner">
+              <div class="flip__front">
+                <div class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V5a3 3 0 0 1 3-3z"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><path d="M12 18v4M8 22h8"/></svg></div>
+                <h3>Бит-мейкинг</h3>
+                <p>Поможем с аранжировкой и битом под твой трек.</p>
+                <span class="bento__price">от 4 000 ₽</span>
+                <span class="flip__hint">Наведи — подробнее</span>
+              </div>
+              <div class="flip__back">
+                <h4>Свой звук</h4>
+                <p>Создаём биты с нуля или дорабатываем твою заготовку под нужное настроение и жанр.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Тарифы -->
+    <section class="pricing section" id="pricing" style="padding-top:0;">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="section__tag" data-reveal>Тарифы</span>
+          <h2 class="section__title" data-reveal>Прозрачные цены<br>без сюрпризов</h2>
+        </div>
+        <div class="pricing__grid">
+          <article class="price-card" data-reveal data-cursor="hover">
+            <h3 class="price-card__name">Старт</h3>
+            <p class="price-card__desc">Первая запись или короткая сессия</p>
+            <div class="price-card__price"><span>1 500</span> ₽/час</div>
+            <ul><li>Запись вокала</li><li>Помощь инженера</li><li>Исходники в подарок</li><li>Доступ к лаунджу</li></ul>
+            <a href="contacts.html" class="btn btn--ghost btn--block" data-cursor="hover">Выбрать</a>
+          </article>
+          <article class="price-card price-card--featured" data-reveal data-cursor="hover">
+            <span class="price-card__badge">Хит</span>
+            <h3 class="price-card__name">Релиз</h3>
+            <p class="price-card__desc">Трек под ключ — от записи до мастера</p>
+            <div class="price-card__price"><span>7 900</span> ₽</div>
+            <ul><li>Запись + дубли без лимита по часу</li><li>Сведение трека</li><li>Мастеринг под стриминг</li><li>2 правки included</li></ul>
+            <a href="contacts.html" class="btn btn--primary btn--block" data-cursor="hover">Забронировать</a>
+          </article>
+          <article class="price-card" data-reveal data-cursor="hover">
+            <h3 class="price-card__name">Аренда</h3>
+            <p class="price-card__desc">Студия под свой проект и команду</p>
+            <div class="price-card__price"><span>1 200</span> ₽/час</div>
+            <ul><li>Зал целиком</li><li>Свет и техника</li><li>Лаундж и кухня</li><li>Гибкое время</li></ul>
+            <a href="contacts.html" class="btn btn--ghost btn--block" data-cursor="hover">Выбрать</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок скидки 20% на первое посещение -->
+    <section class="discount section" style="padding-top:0;">
+      <div class="container">
+        <div class="discount__inner" data-reveal>
+          <div class="discount__badge">−20%</div>
+          <div class="discount__text">
+            <h2>Скидка 20% на первое посещение</h2>
+            <p>Записываешься у нас впервые? Оставь заявку — и получи 20% скидки на первую сессию любого формата.</p>
+          </div>
+          <div class="discount__cta">
+            <a href="contacts.html" class="btn btn--primary" data-cursor="hover">Получить скидку</a>
+            <small>Промокод придёт в ответном сообщении</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band section" style="padding-top:0;">
+      <div class="container"><div class="cta-band__inner" data-reveal>
+        <h2>Не знаешь, <em>что выбрать?</em></h2>
+        <p>Напиши нам — подскажем оптимальный формат под твою задачу и бюджет.</p>
+        <a href="contacts.html" class="btn btn--primary" data-cursor="hover">Получить консультацию</a>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand"><a href="index.html" class="logo logo--lg">WIX<span class="logo__accent">SOUND</span></a><p>Студия звукозаписи в Москве. Запись · Сведение · Мастеринг.</p></div>
+      <div class="footer__col"><h4>Навигация</h4><a href="about.html" data-cursor="hover">О студии</a><a href="services.html" data-cursor="hover">Услуги</a><a href="gallery.html" data-cursor="hover">Интерьер</a><a href="contacts.html" data-cursor="hover">Контакты</a></div>
+      <div class="footer__col"><h4>Контакты</h4><a href="tel:+74951234567" data-cursor="hover">+7 (495) 123-45-67</a><a href="https://t.me/wixsound" target="_blank" rel="noopener" data-cursor="hover">Telegram · @wixsound</a><span>Москва, центр</span></div>
+    </div>
+    <div class="container footer__bottom"><span>© 2026 WIX SOUND. Все права защищены.</span><a href="#" class="footer__top" data-cursor="hover">Наверх ↑</a></div>
+  </footer>
+
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>
